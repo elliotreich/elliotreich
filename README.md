@@ -46,7 +46,7 @@ File and track NYC 311 requests from a friendly PWA.
 ### Access OS — healthcare access scoring
 Find providers actually accepting your insurance, with confidence scores from real reports.
 
-- **Case study:** [`access-os`](https://github.com/elliotreich/access-os)
+- **Case study:** [`access-os-docs`](https://github.com/elliotreich/access-os-docs)
 - **Stack:** TypeScript, Next.js
 - **Status:** Private research — case study is the public surface
 
