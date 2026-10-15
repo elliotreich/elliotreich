@@ -11,8 +11,8 @@ All flagships run as live products. Production source remains private (live infr
 ### City Ledger — provenance-first NYC building intelligence
 Enter any NYC address → resolves to tax lot / building identity (BBL/BIN) → physical attributes, construction signals, civic context, ownership evidence, and a cross-source timeline with explicit provenance and ambiguity warnings.
 
-- **Live:** [cityledger.elliotreich.com](https://cityledger.elliotreich.com)
-- **Case study:** [`city-ledger`](https://github.com/elliotreich/city-ledger) — address-first design, why BBL-over-BIN, provider health
+- **Live:** [elliotreich.com/ledger](https://elliotreich.com/ledger/)
+- **Case study:** [`city-ledger-public`](https://github.com/elliotreich/city-ledger-public) — address-first design, why BBL-over-BIN, source provenance
 - **Stack:** TypeScript, Vite, Cloudflare Worker, NYC open data
 
 ### Civic Bridge — your voice, routed to Congress with an honest receipt
@@ -66,7 +66,7 @@ Public-data foundation + officer identity graph with temporal identity and expli
 ## Public code
 
 - **Native macOS / Swift:** [`openchord`](https://github.com/elliotreich/openchord) (MusicKit companion, 7 tests), [`musicshuffle-macos`](https://github.com/elliotreich/musicshuffle-macos) (shuffle wheel + WidgetKit), [`tack`](https://github.com/elliotreich/tack) (Vision + OCR whiteboard, Swift 6), [`libby-mac`](https://github.com/elliotreich/libby-mac) (Libby wrapper)
-- **Tools:** [`shopping-tools`](https://github.com/elliotreich/shopping-tools) (Python stdlib + SearXNG + SQLite), [`twofa`](https://github.com/elliotreich/twofa) (Messages DB + clipboard)
+- **Tools:** [`twofa`](https://github.com/elliotreich/twofa) (Messages DB + clipboard)
 - **Wrappers:** [`single-site-apps`](https://github.com/elliotreich/single-site-apps) (WKWebView)
 
 ## Source boundaries
