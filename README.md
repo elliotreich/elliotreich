@@ -36,13 +36,6 @@ Directory of free museum access, family resources, and city programs.
 - **Case study:** [`myfree-nyc`](https://github.com/elliotreich/myfree-nyc)
 - **Stack:** TypeScript, Next.js, Cloudflare Pages
 
-### my311.nyc — 311 service request PWA
-File and track NYC 311 requests from a friendly PWA.
-
-- **Live:** [my311.nyc](https://my311.nyc)
-- **Case study:** [`my311-docs`](https://github.com/elliotreich/my311-docs)
-- **Stack:** TypeScript, Vite, Cloudflare Worker
-
 ### Access OS — healthcare access scoring
 Find providers actually accepting your insurance, with confidence scores from real reports.
 
