@@ -2,11 +2,11 @@
 
 I build public-interest products that make complex systems usable — especially civic workflows, public-data products, and evidence-rich tools.
 
-**Site:** [elliotreich.com](https://elliotreich.com) · **Selected work:** live products below (private source, public case studies) · **Writing:** [elliotreich.com/#writing](https://elliotreich.com/#writing)
+[Website](https://elliotreich.com) · [Writing](https://elliotreich.com/#writing)
 
-## Selected work — live products
+## Selected work
 
-All flagships run as live products. Production source remains private (live infra, operational workflows, or sensitive data); the linked case-study repos are the public legibility layer — they document the product, architecture, decisions, and how to verify, without pretending private production source is open source.
+The case studies explain how each product works and what visitors can verify. The production repositories are private.
 
 ### City Ledger — provenance-first NYC building intelligence
 Enter any NYC address → resolves to tax lot / building identity (BBL/BIN) → physical attributes, construction signals, civic context, ownership evidence, and a cross-source timeline with explicit provenance and ambiguity warnings.
@@ -16,18 +16,18 @@ Enter any NYC address → resolves to tax lot / building identity (BBL/BIN) → 
 - **Stack:** TypeScript, Vite, Cloudflare Worker, NYC open data
 
 ### Civic Bridge — your voice, routed to Congress with an honest receipt
-Write once → route to your House member + both Senators. Strategy-based delivery (direct vs official-origin session), honest receipts.
+Write once to your House member and both senators. The receipt distinguishes confirmed submissions from messages you still need to finish on an office’s website.
 
 - **Live:** [myposition.us](https://myposition.us)
 - **Case study:** [`myposition.us-public`](https://github.com/elliotreich/myposition.us-public)
 - **Stack:** Python, FastAPI, Cloudflare, official contact forms
 
 ### NYC Bridge — to City Hall
-One message to your 11 NYC city + state officials via each office’s official form.
+Enter a New York City address, review the matched Council office and confirm by email before the message goes out.
 
 - **Live:** [tellcityhall.nyc](https://tellcityhall.nyc)
 - **Case study:** [`tellcityhall.nyc-public`](https://github.com/elliotreich/tellcityhall.nyc-public)
-- **Stack:** Python, state/city routing
+- **Stack:** Cloudflare Pages and Workers
 
 ### myfree.nyc — what free NYC resources exist and what to bring
 Directory of free museum access, family resources, and city programs.
@@ -36,15 +36,15 @@ Directory of free museum access, family resources, and city programs.
 - **Case study:** [`myfree.nyc-public`](https://github.com/elliotreich/myfree.nyc-public)
 - **Stack:** TypeScript, Next.js, Cloudflare Pages
 
-### Access OS (working name) — provider directories you can trust
-Provider directories are often wrong: listed as in-network when they aren't, or "accepting patients" with a six-month wait. This project is a way to check directory listings and keep them accurate. The first test case is New York State Medicaid members, who are all entitled to virtual therapy appointments.
+### Access OS — checking provider availability
+Compare directory listings with recent reports for a specific insurance plan. Conflicting reports lower confidence, and the score cannot guarantee an appointment.
 
 - **Case study:** [`access-os-public`](https://github.com/elliotreich/access-os-public)
 - **Stack:** TypeScript, Next.js
 - **Status:** Private research. The case study is the public surface.
 
-### myRights — provenance-preserving police-accountability foundation
-Public-data foundation + officer identity graph with temporal identity and explicit uncertainty. Public records only, and every fact keeps its source.
+### myRights — police encounters and public records in NYC
+Find guidance for [after an encounter](https://myrights.nyc/after/) and [search public records](https://myrights.nyc/records/). The data pipeline preserves sources and flags uncertain identity matches.
 
 - **Live:** [myrights.nyc](https://myrights.nyc) · [api.myrights.nyc](https://api.myrights.nyc)
 - **Case study:** [`myrights.nyc-public`](https://github.com/elliotreich/myrights.nyc-public)
